@@ -1,0 +1,20 @@
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Node (caso venha a ser usado)
+node_modules/
+dist/
+
+# Netlify
+.netlify/
+
+# Segredos
+.env
+.env.*
