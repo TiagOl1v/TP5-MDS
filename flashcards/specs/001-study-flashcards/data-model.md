@@ -1,15 +1,15 @@
 # Data Model: Flashcards de Estudo
 
-## Card data
+## Entity: Card
 
 The static deck contains an ordered list of cards. The card format is specified
 in [contracts/card-data.md](./contracts/card-data.md).
 
 | Field | Type | Rules |
 |-------|------|-------|
-| `id` | String | Required, non-empty, and unique within the deck; stable across shuffles. |
-| `front` | String | Required and non-empty after trimming; contains the study prompt. |
-| `back` | String | Required and non-empty after trimming; contains the answer and differs from the front. |
+| `Card.id` | String | Required, non-empty, and unique within the deck; stable across shuffles. |
+| `Card.front` | String | Required and non-empty after trimming; contains the study prompt. |
+| `Card.back` | String | Required and non-empty after trimming; contains the answer and differs from the front. |
 
 The initial deck MUST contain at least eight valid cards. If the JSON is
 unavailable, malformed, too small, or contains an invalid card, the session
@@ -17,20 +17,28 @@ does not start and the user receives a clear error message. The app does not
 silently skip invalid cards, which could otherwise make progress and totals
 misleading.
 
-## Study session
+## Entity: StudySession
 
 | Attribute | Meaning |
 |-----------|---------|
-| Original card order | The loaded sequence, retained so restart can restore it. |
-| Study order | Current sequence of cards not yet classified, plus the active card. |
-| Current card | The one card shown to the user, or none when the session is complete. |
-| Visible side | `front` or `back`; starts at `front` for each card. |
-| Classification by card ID | `unanswered`, `know`, or `review`; stored only for the current session. |
-| Progress | Number of classified cards divided by total valid cards; derived from classifications. |
+| `StudySession.originalCardOrder` | Loaded sequence of card IDs, retained so restart can restore it. |
+| `StudySession.studyOrder` | Current sequence of the active card and cards not yet classified. |
+| `StudySession.currentCardId` | ID of the one card shown to the user, or none when complete. |
+| `StudySession.visibleSide` | `front` or `back`; starts at `front` for each card. |
+| `StudySession.classificationByCardId` | Map from card ID to `unanswered`, `know`, or `review`; session-only. |
+| `StudySession.progress.classifiedCount` | Number of cards classified; derived from the classification map. |
+| `StudySession.progress.totalCount` | Number of valid cards in the deck. |
 
 The `know` and `review` counts are derived from the classification map rather
 than stored separately. This keeps the final summary consistent with the
 responses recorded for each card.
+
+## Entity: SessionSummary
+
+| Field | Meaning |
+|-------|---------|
+| `SessionSummary.knowCount` | Number of cards classified as `know`, derived from the session map. |
+| `SessionSummary.reviewCount` | Number of cards classified as `review`, derived from the session map. |
 
 ## State transitions
 
