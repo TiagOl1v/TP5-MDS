@@ -2,11 +2,11 @@
 
 | Campo | Valor |
 |-------|-------|
-| Método | _Vibe Coding / Spec-Driven_ |
-| Agente / LLM | |
-| Ferramenta SDD (se aplicável) | |
-| Ordem (1.ª ou 2.ª tarefa) | |
-| Membros presentes | |
+| Método | Spec-Driven Development |
+| Agente / LLM | GitHub Copilot (VS Code), modelo Copilot Fusion (Standard); o rodapé das respostas indicou gpt-6-luna |
+| Ferramenta SDD (se aplicável) | GitHub Spec Kit (specify-cli 1.4.9.dev0, integração copilot, scripts PowerShell) |
+| Ordem (1.ª ou 2.ª tarefa) | 2.ª |
+| Membros presentes | Tiago |
 
 ## 1. Registo de sessões de trabalho
 
@@ -14,7 +14,7 @@ Preencher **durante** o trabalho, não no fim.
 
 | # | Data | Início | Fim | Duração (min) | Fase / atividade | Nº prompts | Quem | Notas |
 |---|------|--------|-----|---------------|------------------|------------|------|-------|
-| 1 | | | | | | | | |
+| 1 | 2026-12-05 | 17:50 | 18:21 | 31 | Iteração 1: constitution → specify → plan → tasks → implement | 5 | Tiago | Um prompt por fase, um commit por fase. Tempo do agente: constitution 38 s, plan 2 min 08 s, implement 6 min 52 s (17 tarefas, validação no browser com Playwright a 320 px). O resto do tempo foi leitura e revisão dos artefactos |
 | 2 | | | | | | | | |
 | 3 | | | | | | | | |
 
@@ -33,7 +33,7 @@ Cada vez que algo teve de ser refeito, desfeito ou deitado fora.
 
 | # | Data/hora | Descrição | Critério de aceitação afetado | Como foi detetado | Corrigido? (prompts / min) |
 |---|-----------|-----------|-------------------------------|-------------------|----------------------------|
-| 1 | | | | | |
+| 1 | 2026-12-05 18:19 | Overflow horizontal no ecrã de 320 px | Visualmente apelativo e responsivo | Pelo próprio agente, na tarefa de validação T017 (Playwright no browser do VS Code) | Sim, pelo agente durante o implement (0 prompts extra) |
 
 ## 4. Esforço e frustração (1 = muito baixo … 5 = muito alto)
 
