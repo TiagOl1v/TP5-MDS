@@ -71,4 +71,4 @@ requirements, and PATCH for clarifications that do not change policy. Compliance
 MUST be checked during implementation and review; deviations require explicit
 rationale and approval.
 
-**Version**: 1.0.0 | **Ratified**: TODO(RATIFICATION_DATE): original adoption date unknown | **Last Amended**: 2026-12-05
+**Version**: 1.0.0 | **Ratified**: 2026-12-05 | **Last Amended**: 2026-12-05
