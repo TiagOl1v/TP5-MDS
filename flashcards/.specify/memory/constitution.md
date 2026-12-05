@@ -1,50 +1,74 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report
+Version change: unversioned scaffold -> 1.0.0 (initial adoption)
+Modified principles: empty template slots -> Native Web, JSON Data, Mobile-First UX, Learning Flow, Verifiable Quality
+Added sections: Additional Constraints; Development Workflow
+Removed sections: none
+Follow-up TODO: confirm the original ratification date.
+-->
+
+# Flashcards de Estudo Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Native Web Simplicity
+The application MUST use HTML, CSS, and vanilla JavaScript without a framework.
+New dependencies or build tooling require a demonstrated need and an approved
+constitution amendment. This keeps the project small, understandable, and easy to
+run in a browser.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. JSON as the Content Source
+Flashcard content MUST be stored in a JSON file rather than duplicated in
+application logic. The application MUST handle the documented card fields
+consistently and report malformed or unavailable data clearly.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Mobile-First, Accessible UX
+The interface MUST be designed for small touch screens first and remain usable
+across common viewport sizes. Controls MUST have clear labels and usable touch
+targets; content MUST remain readable, keyboard-operable, and sufficiently
+contrasted. Visual polish MUST NOT come at the expense of usability.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Complete Learning Flow
+The study experience MUST make it clear how to reveal a card, record whether it
+is known or needs review, follow progress, and finish or restart a session.
+Shuffling MUST preserve valid cards and the session summary MUST reflect the
+learner's recorded choices.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Verifiable Quality
+Changes MUST be checked against the feature's acceptance criteria. Tests or
+repeatable browser checks MUST cover the study flow and relevant edge cases,
+including invalid or unavailable card data. Validation MUST include a narrow
+mobile viewport so layout and touch interactions are not assumed from desktop
+behavior.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Additional Constraints
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+The application is a browser-based study tool with JSON-backed cards. Keep
+content, presentation, and interaction responsibilities distinct within the
+existing project structure. Do not introduce a server, framework, or dependency
+unless the need is documented and approved through the governance process.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Development Workflow
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Work MUST follow the project's Spec-Driven Development approach: define scope
+and acceptance criteria before implementation, then verify the delivered
+behavior against them. Reviews MUST check the Core Principles, acceptance
+criteria, JSON data handling, and responsive behavior. Changes to study behavior
+MUST be checked through the affected user flow, not only by inspecting source.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution governs project decisions and supersedes conflicting local
+conventions. Amendments MUST be documented in the constitution, reviewed for
+their effect on existing principles and project artifacts, and reflected in an
+updated version and amendment date. Reviews MUST identify any non-compliant
+change and either require correction or approve an explicit amendment before
+integration.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+Versioning follows semantic versioning: MAJOR for incompatible changes to
+principles or governance, MINOR for new principles or materially expanded
+requirements, and PATCH for clarifications that do not change policy. Compliance
+MUST be checked during implementation and review; deviations require explicit
+rationale and approval.
+
+**Version**: 1.0.0 | **Ratified**: TODO(RATIFICATION_DATE): original adoption date unknown | **Last Amended**: 2026-12-05
