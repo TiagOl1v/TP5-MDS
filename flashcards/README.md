@@ -1,6 +1,6 @@
 # Tarefa B — Flashcards de Estudo
 
-**Método:** _Vibe Coding / Spec-Driven_ (riscar o que não se aplica)
+**Método:** Spec-Driven Development
 
 ## Critérios de aceitação (do enunciado)
 
