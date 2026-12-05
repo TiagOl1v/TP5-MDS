@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f3f5fb">
+    <title>Flashcards de Estudo</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Flashcards de Estudo, início">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span class="brand-name">flashcards<span>de estudo</span></span>
+      </a>
+      <span class="header-note">Um passo de cada vez</span>
+    </header>
+
+    <main class="app-shell">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> A tua pausa para aprender</p>
+        <h1 id="page-title">Aprende ao<br class="mobile-break"> teu ritmo.</h1>
+        <p class="intro-copy">Revela, recorda e consolida o que sabes.</p>
+      </section>
+
+      <p id="app-status" class="sr-only" role="status" aria-live="polite">A preparar o baralho.</p>
+      <p id="error-message" class="error-message" role="alert" hidden></p>
+
+      <section id="study-view" class="study-panel" aria-label="Sessão de estudo" hidden>
+        <div class="session-progress">
+          <div class="progress-heading">
+            <span>Progresso da sessão</span>
+            <span class="progress-readout">
+              <span id="progress-label">0 de 8 concluídas</span>
+              <span id="progress-percent">0%</span>
+            </span>
+          </div>
+          <div
+            id="progress-bar"
+            class="progress-bar"
+            role="progressbar"
+            aria-labelledby="progress-title"
+            aria-valuemin="0"
+            aria-valuemax="8"
+            aria-valuenow="0"
+            aria-valuetext="0 de 8 cartas concluídas"
+          >
+            <span id="progress-fill" class="progress-fill"></span>
+          </div>
+          <span id="progress-title" class="sr-only">Progresso da sessão</span>
+        </div>
+
+        <div class="card-shell">
+          <button
+            id="card-toggle"
+            class="card-toggle"
+            type="button"
+            aria-pressed="false"
+            aria-label="Revelar o verso da carta"
+          >
+            <span id="card-inner" class="card-inner">
+              <span id="front-face" class="card-face card-face-front" aria-hidden="false">
+                <span class="card-face-heading">
+                  <span class="card-side-label">FRENTE</span>
+                  <span id="front-index" class="card-index"></span>
+                </span>
+                <span class="card-copy">
+                  <span class="card-prompt-label">PERGUNTA</span>
+                  <span id="card-front" class="card-text"></span>
+                </span>
+                <span class="card-hint"><span aria-hidden="true">↻</span> Toca para revelar</span>
+              </span>
+              <span id="back-face" class="card-face card-face-back" aria-hidden="true">
+                <span class="card-face-heading">
+                  <span class="card-side-label">VERSO</span>
+                  <span id="back-index" class="card-index"></span>
+                </span>
+                <span class="card-copy">
+                  <span class="card-prompt-label">RESPOSTA</span>
+                  <span id="card-back" class="card-text"></span>
+                </span>
+                <span class="card-hint"><span aria-hidden="true">↻</span> Toca para voltar</span>
+              </span>
+            </span>
+          </button>
+        </div>
+
+        <div id="classification-actions" class="classification-actions">
+          <button id="know-button" class="choice-button choice-button-know" type="button" disabled>
+            <span class="choice-icon" aria-hidden="true">✓</span>
+            <span>Sei</span>
+          </button>
+          <button id="review-button" class="choice-button choice-button-review" type="button" disabled>
+            <span class="choice-icon" aria-hidden="true">↻</span>
+            <span>Rever</span>
+          </button>
+        </div>
+        <div class="study-footer-actions">
+          <button
+            id="shuffle-button"
+            class="shuffle-button"
+            type="button"
+            aria-label="Baralhar cartas por estudar"
+          >
+            <span class="shuffle-icon" aria-hidden="true">⤨</span>
+            Baralhar cartas
+          </button>
+        </div>
+      </section>
+      <section id="summary-view" class="summary-panel" aria-labelledby="summary-title" hidden>
+        <span class="summary-mark" aria-hidden="true">✦</span>
+        <p class="eyebrow summary-eyebrow">Sessão concluída</p>
+        <h2 id="summary-title" class="summary-title" tabindex="-1">Excelente trabalho!</h2>
+        <p class="summary-copy">Aqui está o resultado da tua revisão.</p>
+
+        <div class="summary-counts">
+          <div class="summary-count summary-count-know">
+            <span class="summary-label">Sei</span>
+            <strong id="know-count" class="summary-number">0</strong>
+            <span class="summary-unit">cartas</span>
+          </div>
+          <div class="summary-count summary-count-review">
+            <span class="summary-label">Rever</span>
+            <strong id="review-count" class="summary-number">0</strong>
+            <span class="summary-unit">cartas</span>
+          </div>
+        </div>
+        <p id="summary-total" class="summary-total"></p>
+        <button id="restart-button" class="restart-button" type="button">
+          <span aria-hidden="true">↻</span>
+          Recomeçar sessão
+        </button>
+      </section>
+
+      <footer class="page-footer">
+        <span class="footer-spark" aria-hidden="true">✦</span>
+        <span>Pequenas revisões, grandes descobertas.</span>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -11,6 +11,8 @@ desktop.ini
 # Node (caso venha a ser usado)
 node_modules/
 dist/
+build/
+*.log
 
 # Netlify
 .netlify/

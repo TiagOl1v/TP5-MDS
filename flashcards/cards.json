@@ -1,0 +1,42 @@
+[
+  {
+    "id": "card-01",
+    "front": "Qual é o planeta conhecido como Planeta Vermelho?",
+    "back": "Marte."
+  },
+  {
+    "id": "card-02",
+    "front": "Qual é a capital de Portugal?",
+    "back": "Lisboa."
+  },
+  {
+    "id": "card-03",
+    "front": "Qual é o maior oceano da Terra?",
+    "back": "Oceano Pacífico."
+  },
+  {
+    "id": "card-04",
+    "front": "Qual é a fórmula química da água?",
+    "back": "H2O."
+  },
+  {
+    "id": "card-05",
+    "front": "Como se chama o processo pelo qual as plantas usam luz para produzir alimento?",
+    "back": "Fotossíntese."
+  },
+  {
+    "id": "card-06",
+    "front": "Quantos lados tem um hexágono?",
+    "back": "Seis."
+  },
+  {
+    "id": "card-07",
+    "front": "Qual é o maior animal conhecido atualmente?",
+    "back": "A baleia-azul."
+  },
+  {
+    "id": "card-08",
+    "front": "Qual é a moeda oficial do Japão?",
+    "back": "O iene."
+  }
+]
