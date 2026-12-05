@@ -1,0 +1,58 @@
+[
+  {
+    "category": "Geografia",
+    "question": "Qual é a capital da Austrália?",
+    "options": ["Sydney", "Canberra", "Melbourne", "Perth"],
+    "answer": 1,
+    "explanation": "Canberra foi escolhida como capital em 1908, como compromisso entre Sydney e Melbourne."
+  },
+  {
+    "category": "Ciência",
+    "question": "Qual é o planeta mais próximo do Sol?",
+    "options": ["Vénus", "Terra", "Mercúrio", "Marte"],
+    "answer": 2,
+    "explanation": "Mercúrio é o primeiro planeta do Sistema Solar e completa uma órbita em apenas 88 dias terrestres."
+  },
+  {
+    "category": "Natureza",
+    "question": "Qual é o maior animal do planeta?",
+    "options": ["Elefante-africano", "Tubarão-baleia", "Baleia-azul", "Girafa"],
+    "answer": 2,
+    "explanation": "A baleia-azul pode ultrapassar os 30 metros de comprimento e pesar cerca de 180 toneladas."
+  },
+  {
+    "category": "Literatura",
+    "question": "Quem escreveu «Os Lusíadas»?",
+    "options": ["Fernando Pessoa", "Eça de Queirós", "Gil Vicente", "Luís de Camões"],
+    "answer": 3,
+    "explanation": "Luís de Camões publicou a epopeia «Os Lusíadas» em 1572."
+  },
+  {
+    "category": "Espaço",
+    "question": "Qual é o nome da galáxia onde se encontra o Sistema Solar?",
+    "options": ["Andrómeda", "Via Láctea", "Galáxia do Triângulo", "Olho Negro"],
+    "answer": 1,
+    "explanation": "O Sistema Solar está num dos braços espirais da Via Láctea, a cerca de 26 mil anos-luz do centro."
+  },
+  {
+    "category": "História",
+    "question": "Em que ano chegou o ser humano à Lua pela primeira vez?",
+    "options": ["1965", "1969", "1972", "1975"],
+    "answer": 1,
+    "explanation": "A missão Apollo 11 pousou na Lua em julho de 1969. Neil Armstrong foi o primeiro a dar os passos na superfície."
+  },
+  {
+    "category": "Ciência",
+    "question": "Que elemento químico tem o símbolo «O»?",
+    "options": ["Ouro", "Ósmio", "Oxigénio", "Óxido"],
+    "answer": 2,
+    "explanation": "O símbolo O representa o oxigénio, o elemento mais abundante na crosta terrestre."
+  },
+  {
+    "category": "Geografia",
+    "question": "Qual é o maior oceano da Terra?",
+    "options": ["Atlântico", "Índico", "Ártico", "Pacífico"],
+    "answer": 3,
+    "explanation": "O Pacífico cobre cerca de um terço da superfície terrestre e é maior do que todos os continentes juntos."
+  }
+]

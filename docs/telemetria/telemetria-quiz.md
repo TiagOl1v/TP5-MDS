@@ -2,11 +2,11 @@
 
 | Campo | Valor |
 |-------|-------|
-| Método | _Vibe Coding / Spec-Driven_ |
-| Agente / LLM | |
-| Ferramenta SDD (se aplicável) | |
-| Ordem (1.ª ou 2.ª tarefa) | |
-| Membros presentes | |
+| Método | Vibe Coding |
+| Agente / LLM | GitHub Copilot (VS Code), modelo Copilot Fusion (Standard) |
+| Ferramenta SDD (se aplicável) | Não aplicável |
+| Ordem (1.ª ou 2.ª tarefa) | 1.ª |
+| Membros presentes | Tiago |
 
 ## 1. Registo de sessões de trabalho
 
@@ -14,7 +14,7 @@ Preencher **durante** o trabalho, não no fim.
 
 | # | Data | Início | Fim | Duração (min) | Fase / atividade | Nº prompts | Quem | Notas |
 |---|------|--------|-----|---------------|------------------|------------|------|-------|
-| 1 | | | | | | | | |
+| 1 | 2026-12-05 | 17:01 | 17:06 | ~5 | Iteração 1: prompt inicial → app gerada | 1 | Tiago | Um único prompt; o agente gerou index.html, styles.css, app.js e questions.json de uma vez |
 | 2 | | | | | | | | |
 | 3 | | | | | | | | |
 

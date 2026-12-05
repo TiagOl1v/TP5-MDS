@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f5f2">
+    <meta name="description" content="Um quiz rápido de cultura geral. Tens 15 segundos para responder a cada pergunta.">
+    <title>Quiz relâmpago — testa os teus conhecimentos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Quiz relâmpago, início">
+          <span class="brand-mark" aria-hidden="true">q.</span>
+          <span>quiz<span class="brand-light">relâmpago</span></span>
+        </a>
+        <span class="topbar-note"><span class="live-dot" aria-hidden="true"></span> um desafio rápido</span>
+      </header>
+
+      <section class="quiz-card" aria-labelledby="page-title">
+        <div class="card-content">
+          <div class="eyebrow"><span class="eyebrow-line"></span> cultura geral <span class="eyebrow-line"></span></div>
+          <h1 id="page-title">Sabes mais do que<br class="desktop-break"> <span>imaginas?</span></h1>
+          <p class="intro">8 perguntas. 15 segundos cada. Vamos descobrir.</p>
+
+          <div id="loading" class="loading-state" role="status">A preparar o desafio<span class="loading-dots" aria-hidden="true">...</span></div>
+          <div id="error" class="error-state" role="alert" hidden>
+            <p>Não foi possível carregar as perguntas.</p>
+            <button id="retry-button" class="text-button" type="button">Tentar novamente</button>
+          </div>
+
+          <div id="game" hidden>
+            <div class="quiz-meta">
+              <span id="question-count" class="question-count">PERGUNTA 1 <span>/ 8</span></span>
+              <div id="timer" class="timer" role="timer" aria-label="15 segundos restantes">
+                <svg class="timer-ring" viewBox="0 0 44 44" aria-hidden="true">
+                  <circle class="timer-track" cx="22" cy="22" r="18"></circle>
+                  <circle id="timer-circle" class="timer-progress" cx="22" cy="22" r="18"></circle>
+                </svg>
+                <span id="timer-value">15</span>
+              </div>
+            </div>
+            <div class="progress-track" role="progressbar" aria-label="Progresso do quiz" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0">
+              <div id="progress-fill" class="progress-fill"></div>
+            </div>
+
+            <div class="question-area">
+              <p id="question-category" class="question-category"></p>
+              <h2 id="question-text" class="question-text" tabindex="-1"></h2>
+              <div id="answers" class="answers" role="group" aria-labelledby="question-text"></div>
+            </div>
+            <div id="feedback" class="feedback" aria-live="polite" aria-atomic="true" hidden>
+              <span id="feedback-icon" class="feedback-icon" aria-hidden="true"></span>
+              <div>
+                <strong id="feedback-title"></strong>
+                <p id="feedback-detail"></p>
+              </div>
+            </div>
+            <div class="card-footer">
+              <span class="keyboard-hint">Escolhe a resposta certa</span>
+              <button id="next-button" class="next-button" type="button" hidden>
+                <span id="next-label">Continuar</span><span aria-hidden="true">↗</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="results" class="results" hidden aria-live="polite">
+            <div id="result-mark" class="result-mark" aria-hidden="true">✦</div>
+            <p class="result-kicker">DESAFIO CONCLUÍDO</p>
+            <h2 id="result-title">Muito bem!</h2>
+            <p id="result-score" class="result-score"></p>
+            <p id="result-message" class="result-message"></p>
+            <button id="restart-button" class="restart-button" type="button">
+              Jogar novamente <span aria-hidden="true">↻</span>
+            </button>
+          </div>
+        </div>
+        <div class="card-decoration" aria-hidden="true"><span></span><span></span><span></span></div>
+      </section>
+
+      <footer class="page-footer">
+        <span>Confia no teu instinto.</span>
+        <span>Feito para mentes curiosas <span class="footer-star" aria-hidden="true">✳</span></span>
+      </footer>
+    </main>
+  </body>
+</html>

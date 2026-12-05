@@ -1,17 +1,14 @@
-# Tarefa A — Quiz Relâmpago
+# Quiz relâmpago
 
-**Método:** _Vibe Coding / Spec-Driven_ (riscar o que não se aplica)
+Quiz de cultura geral feito com HTML, CSS e JavaScript sem frameworks. Cada ronda tem oito perguntas, com 15 segundos para responder a cada uma.
 
-## Critérios de aceitação (do enunciado)
+## Executar
 
-- [ ] Pelo menos 8 perguntas de escolha múltipla (dados no código ou num ficheiro JSON)
-- [ ] Uma pergunta de cada vez, com 3–4 opções
-- [ ] Temporizador por pergunta (ex.: 15 s); esgotar o tempo conta como resposta errada
-- [ ] Indicador de progresso (ex.: "3/8" ou barra de progresso)
-- [ ] Feedback imediato após responder (certo / errado)
-- [ ] Ecrã final com o nº de respostas certas e botão "recomeçar"
-- [ ] Visualmente apelativo e responsivo
+Como as perguntas são carregadas de `questions.json`, abre a pasta através de um servidor HTTP local (por exemplo, a extensão Live Server do VS Code) ou publica-a num serviço de alojamento estático. Abrir o `index.html` diretamente como ficheiro pode impedir o carregamento do JSON pelo navegador.
 
-## Notas
+## Ficheiros
 
-_Esta pasta começa vazia de propósito: todo o código é produzido durante a experiência._
+- `index.html`: estrutura e conteúdo da página.
+- `styles.css`: apresentação responsiva e estados visuais do quiz.
+- `app.js`: carregamento das perguntas, temporizador, feedback e pontuação.
+- `questions.json`: perguntas, opções, índice da resposta certa e explicação.
