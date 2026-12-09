@@ -452,10 +452,21 @@ h1 {
   transition: color 160ms ease, border-color 160ms ease, background 160ms ease;
 }
 
-.shuffle-button:hover {
+.shuffle-button:not(:disabled):hover {
   border-color: #cdd3ff;
   color: var(--blue-dark);
   background: #f8f8ff;
+}
+
+.shuffle-button:disabled {
+  border-color: #dfe2eb;
+  color: #5d667a;
+  background: #f1f2f7;
+  cursor: not-allowed;
+}
+
+.shuffle-button:disabled .shuffle-icon {
+  color: #8d95a8;
 }
 
 .shuffle-icon {

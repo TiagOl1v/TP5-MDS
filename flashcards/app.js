@@ -147,6 +147,7 @@ function renderStudySession() {
     const counts = getClassificationCounts();
     elements.studyView.hidden = true;
     elements.summaryView.hidden = false;
+    elements.shuffleButton.disabled = true;
     elements.knowCount.textContent = String(counts.know);
     elements.reviewCount.textContent = String(counts.review);
     elements.summaryTotal.textContent = `100% concluído · ${total} ${total === 1 ? "carta estudada" : "cartas estudadas"}`;
@@ -175,6 +176,7 @@ function renderStudySession() {
   elements.backFace.setAttribute("aria-hidden", String(!showingBack));
   elements.knowButton.disabled = !showingBack;
   elements.reviewButton.disabled = !showingBack;
+  elements.shuffleButton.disabled = !canShuffleStudyOrder();
 }
 
 function toggleCard() {
@@ -237,11 +239,23 @@ function shuffleIds(ids) {
   return shuffled;
 }
 
+function getShuffleableCount() {
+  if (getClassifiedCount() === 0) {
+    return state.studyOrder.length;
+  }
+
+  return Math.max(state.studyOrder.length - 1, 0);
+}
+
+function canShuffleStudyOrder() {
+  return state.currentCardId !== null && getShuffleableCount() >= 2;
+}
+
 function shuffleStudyOrder() {
   const classifiedCount = getClassifiedCount();
 
-  if (state.studyOrder.length <= 1) {
-    elements.status.textContent = "Só falta uma carta; a ordem não foi alterada.";
+  if (!canShuffleStudyOrder()) {
+    elements.status.textContent = "Não há cartas suficientes para alterar a ordem.";
     return;
   }
 
