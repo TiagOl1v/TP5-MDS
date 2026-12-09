@@ -1,6 +1,6 @@
 # Quiz relâmpago
 
-Quiz de cultura geral feito com HTML, CSS e JavaScript sem frameworks. Cada ronda tem oito perguntas, com 15 segundos para responder a cada uma.
+Quiz de cultura geral feito com HTML, CSS e JavaScript sem frameworks. Cada ronda tem oito perguntas, com 15 segundos para responder a cada uma. A ordem das perguntas e das opções é aleatória em cada ronda.
 
 ## Executar
 

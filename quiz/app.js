@@ -23,6 +23,7 @@ const timerCircle = document.querySelector("#timer-circle");
 const progressTrack = document.querySelector(".progress-track");
 const progressFill = document.querySelector("#progress-fill");
 
+let questionBank = [];
 let questions = [];
 let currentQuestion = 0;
 let score = 0;
@@ -48,7 +49,7 @@ async function loadQuestions() {
       throw new Error("O ficheiro de perguntas tem um formato inválido.");
     }
 
-    questions = data;
+    questionBank = data;
     startQuiz();
   } catch (error) {
     console.error("Não foi possível iniciar o quiz:", error);
@@ -70,7 +71,24 @@ function isValidQuestion(question) {
     && typeof question.explanation === "string";
 }
 
+function shuffle(items) {
+  const shuffled = [...items];
+  for (let index = shuffled.length - 1; index > 0; index -= 1) {
+    const randomIndex = Math.floor(Math.random() * (index + 1));
+    [shuffled[index], shuffled[randomIndex]] = [shuffled[randomIndex], shuffled[index]];
+  }
+  return shuffled;
+}
+
 function startQuiz() {
+  questions = shuffle(questionBank).map((question) => {
+    const options = shuffle(question.options.map((text, index) => ({ text, index })));
+    return {
+      ...question,
+      options: options.map((option) => option.text),
+      answer: options.findIndex((option) => option.index === question.answer),
+    };
+  });
   currentQuestion = 0;
   score = 0;
   loadingElement.hidden = true;
