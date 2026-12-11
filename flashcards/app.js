@@ -4,6 +4,7 @@ const elements = {
   status: document.querySelector("#app-status"),
   error: document.querySelector("#error-message"),
   studyView: document.querySelector("#study-view"),
+  cardScene: document.querySelector("#card-scene"),
   cardToggle: document.querySelector("#card-toggle"),
   frontFace: document.querySelector("#front-face"),
   backFace: document.querySelector("#back-face"),
@@ -166,7 +167,7 @@ function renderStudySession() {
   elements.cardBack.textContent = card.back;
   elements.frontIndex.textContent = cardNumber;
   elements.backIndex.textContent = cardNumber;
-  elements.cardToggle.classList.toggle("is-flipped", showingBack);
+  elements.cardScene.classList.toggle("is-flipped", showingBack);
   elements.cardToggle.setAttribute("aria-pressed", String(showingBack));
   elements.cardToggle.setAttribute(
     "aria-label",

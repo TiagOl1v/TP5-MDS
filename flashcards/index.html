@@ -52,14 +52,8 @@
         </div>
 
         <div class="card-shell">
-          <button
-            id="card-toggle"
-            class="card-toggle"
-            type="button"
-            aria-pressed="false"
-            aria-label="Revelar o verso da carta"
-          >
-            <span id="card-inner" class="card-inner">
+          <div id="card-scene" class="card-scene">
+            <div id="card-inner" class="card-inner">
               <span id="front-face" class="card-face card-face-front" aria-hidden="false">
                 <span class="card-face-heading">
                   <span class="card-side-label">FRENTE</span>
@@ -82,8 +76,15 @@
                 </span>
                 <span class="card-hint"><span aria-hidden="true">↻</span> Toca para voltar</span>
               </span>
-            </span>
-          </button>
+            </div>
+          </div>
+          <button
+            id="card-toggle"
+            class="card-toggle"
+            type="button"
+            aria-pressed="false"
+            aria-label="Revelar o verso da carta"
+          ></button>
         </div>
 
         <div id="classification-actions" class="classification-actions">

@@ -2,7 +2,7 @@
 
 ## Pré-requisitos
 
-- Um browser atual para computador ou dispositivo móvel.
+- Firefox e Chrome atuais para computador ou dispositivo móvel.
 - Python 3 para servir localmente os ficheiros estáticos. Não são necessários
   pacotes do projeto nem um passo de build.
 
@@ -20,13 +20,13 @@ servidor, usa Ctrl+C.
 
 ## Validar a funcionalidade
 
-1. Com uma carta apresentada, confirma que o texto da face visível é legível e
-   que o texto do outro lado não transparece.
-2. Ativa a carta por rato ou toque para revelar o verso e volta à frente.
-   Confirma em ambos os lados que apenas o texto da face apresentada fica
-   visível.
-3. Repete a alternância por teclado. Confirma que a face ativa corresponde ao
-   lado anunciado pelas tecnologias de apoio.
+1. No Firefox e no Chrome, com uma carta apresentada, confirma que o texto da
+   face visível é legível e que o texto do outro lado não transparece.
+2. Em ambos os browsers, ativa a carta por rato ou toque para revelar o verso e
+   volta à frente. Confirma em ambos os lados que apenas o texto da face
+   apresentada fica visível.
+3. Em ambos os browsers, repete a alternância por teclado. Confirma que a face
+   ativa corresponde ao lado anunciado pelas tecnologias de apoio.
 4. No início da sessão, confirma que o botão de baralhar está disponível e
    pode ser ativado.
 5. Classifica cartas até restarem três por estudar, incluindo a carta atual.
@@ -43,8 +43,8 @@ servidor, usa Ctrl+C.
    aparece e o botão volta ao estado disponível.
 10. A 320 px de largura, confirma que o texto das cartas permanece legível e
     que as ações essenciais podem ser usadas sem deslocamento horizontal.
-11. Confirma que cada alteração aceite de face ou disponibilidade é refletida
-    em até um segundo.
+11. Confirma em ambos os browsers que cada alteração aceite de face ou
+    disponibilidade é refletida em até um segundo.
 
 ## Publicação estática
 

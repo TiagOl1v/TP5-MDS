@@ -44,7 +44,7 @@ No additional foundational code is required. The existing card/session state in 
 
 - [X] T002 [P] [US1] Verify the existing card-face styles in `styles.css` hide the inactive side and preserve readable mobile wrapping; refine only if validation finds a regression.
 - [X] T003 [P] [US1] Verify the presented face and accessible state stay synchronized in `app.js` and `index.html`, following the canonical definitions of `CardFace.side`, `CardFace.text`, `CardFace.visible`, and `StudySession.visibleSide` in `specs/002-flashcard-visibility-controls/data-model.md`.
-- [ ] T004 [US1] Validate front/back visibility and keyboard/touch flipping using `specs/002-flashcard-visibility-controls/quickstart.md`; correct any related regressions in `styles.css`, `app.js`, or `index.html`.
+- [X] T004 [US1] Validate front/back visibility and keyboard/touch flipping using `specs/002-flashcard-visibility-controls/quickstart.md`; correct any related regressions in `styles.css`, `app.js`, or `index.html`.
 
 **Checkpoint**: User Story 1 is complete when each face is legible only while presented and the same face is active to assistive technology.
 
@@ -70,7 +70,7 @@ No additional foundational code is required. The existing card/session state in 
 
 **Purpose**: Verify the two stories together and preserve responsive, timely interaction.
 
-- [ ] T008 Run the full browser validation in `specs/002-flashcard-visibility-controls/quickstart.md` at desktop and 320 px widths; confirm no horizontal scrolling and that accepted face/button updates appear within one second.
+- [X] T008 Run the full browser validation in `specs/002-flashcard-visibility-controls/quickstart.md` at desktop and 320 px widths; confirm no horizontal scrolling and that accepted face/button updates appear within one second.
 - [ ] T009 Conduct a usability check with students using the button-state scenarios in `specs/002-flashcard-visibility-controls/quickstart.md`; verify that at least 90% identify availability from the button’s appearance.
 
 ---
@@ -136,4 +136,8 @@ Task: T006 Style the disabled shuffle button state in styles.css.
 - [P] marks only tasks that can safely edit separate files concurrently.
 - No automated test framework or new test files are introduced; validation uses the project’s documented browser workflow.
 - Every constrained data-model field used by the implementation has an explicit `data-model.md` citation in T003 or T005.
-- T004 and T008 still require direct pointer/keyboard and 320 px visual browser validation; T009 requires a student usability sample and cannot be inferred from code-level checks.
+- T009 requires a student usability sample and cannot be inferred from code-level checks.
+
+## Phase 6: Convergence
+
+- [X] T010 Refactor the card flip so its 3D scene is not nested inside the native `<button>`, preserve accessible keyboard and touch activation, and verify both flip directions show only the presented face in Firefox and Chrome per US1/AC1–3, FR-001–002, and SC-001 (partial).
